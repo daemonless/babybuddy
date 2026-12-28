@@ -10,6 +10,9 @@ x-daemonless:
   user: "bsd"
   mlock: false
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "admin"
+    password: "admin"
 
   docs:
     env:
