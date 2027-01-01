@@ -3,7 +3,7 @@ name: babybuddy
 x-daemonless:
   title: "Baby Buddy"
   icon: ":material-baby-carriage:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Baby Buddy helps caregivers track sleep, feedings, diaper changes, tummy time and more, to learn about and predict baby's needs without (as much) guess work."
   upstream_url: "https://github.com/babybuddy/babybuddy"
   web_url: "https://docs.baby-buddy.net/"
